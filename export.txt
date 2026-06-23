@@ -1,0 +1,10 @@
+BUG;2026-01-23;死锁问题;4;deadlock,thread,sync;加锁顺序不当
+BUG;2026-01-22;迭代器失效;3;iterator,stl,debug;vector 扩容后
+CONCEPT;2026-01-21;智能指针详解;4;pointer,cpp,memory;
+CONCEPT;2026-01-20;RAII 资源管理;3;raii,cpp,memory;
+CONCEPT;2026-01-18;类型推导与 auto;2;modern,cpp;
+CONCEPT;2026-01-16;虚函数与多态;3;oop,cpp;
+BUG;2026-01-15;内存泄漏（未释放资源）;2;leak,memory;长期运行后触发
+CONCEPT;2026-01-13;左值引用与右值引用;3;moving,cpp;
+BUG;2026-01-12;空指针解引用崩溃;2;priority,debug;出现在 release 版本
+CONCEPT;2026-01-10;RAII 与智能指针;3;memory,cpp;

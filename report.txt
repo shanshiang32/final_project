@@ -1,0 +1,23 @@
+student_id: 2025211724
+total_records: 10
+bad_lines: 0
+
+count_by_type:
+  BUG: 4
+  CONCEPT: 6
+
+difficulty_hist:
+  1: 0
+  2: 3
+  3: 5
+  4: 2
+  5: 0
+
+top_tags:
+  cpp: 6
+  memory: 4
+  debug: 2
+  deadlock: 1
+  iterator: 1
+
+checksum: S296670-R10-B0
